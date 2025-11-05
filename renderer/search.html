@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Search Results</title>
+  <link rel="stylesheet" href="search.css" />
+</head>
+<body>
+  <header>
+    <h1>Search Results</h1>
+    <nav>
+      <button onclick="goTo('homepage.html')">🏠 Home</button>
+      <button onclick="goTo('planner.html')">📅 Planner</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2 id="searchTitle">Results for: <span id="ingredientQuery"></span></h2>
+      <div id="searchResults" class="card-grid">
+        <p>Loading recipes...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="search.js"></script>
+</body>
+</html>

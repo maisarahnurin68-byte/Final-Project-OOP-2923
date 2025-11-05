@@ -1,0 +1,291 @@
+/* Overall page styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #FFE5EC;
+  color: #2c3e50;
+}
+
+/* Header styling */
+header {
+  background-color: #FFFACD;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Navigation styling */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav button,
+nav input[type="text"] {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav button {
+  background-color: #D0F0C0;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+  background-color: #b8e6a1;
+}
+
+nav input[type="text"] {
+  background-color: white;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+/* Main content area */
+main {
+  padding: 20px;
+}
+
+/* Section styling */
+section {
+  margin-bottom: 40px;
+}
+
+section h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* Planner table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.planner-cell {
+  position: relative;
+  background-color: #FFFACD;
+  min-height: 100px;
+  vertical-align: top;
+}
+
+/* Cell content */
+.cell-content {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Stacked buttons */
+.cell-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.cell-buttons button {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #2c3e50;
+  transition: color 0.3s ease;
+}
+
+.cell-buttons button:hover {
+  color: #d6336c;
+}
+
+/* Planner buttons */
+.planner-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.planner-buttons button {
+  padding: 10px 20px;
+  background-color: #D0F0C0;
+  color: #2c3e50;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.planner-buttons button:hover {
+  background-color: #b8e6a1;
+}
+
+/* Search results layout */
+.meal-list {
+  list-style: none;
+  padding: 0;
+}
+
+.meal-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  background-color: white;
+  border: 2px solid #D0F0C0;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.meal-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 15px;
+}
+
+/* Meal info */
+.meal-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #d6336c;
+}
+
+.meal-info button {
+  padding: 6px 12px;
+  background-color: #D0F0C0;
+  color: #2c3e50;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.meal-info button:hover {
+  background-color: #b8e6a1;
+}
+
+/* Sunnah Ingredients Grid */
+.sunnah-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Sunnah Ingredient Card */
+.sunnah-card {
+  width: 180px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.sunnah-card:hover {
+  transform: scale(1.03);
+}
+
+.sunnah-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.sunnah-card p {
+  font-size: 16px;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.sunnah-card button {
+  padding: 8px 12px;
+  background-color: #D0F0C0;
+  color: #2c3e50;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sunnah-card button:hover {
+  background-color: #b8e6a1;
+}
+
+/* Unified planner form styling */
+.planner-form select,
+.planner-form input[type="text"],
+.planner-form button {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px 15px;
+  margin: 8px 0;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #D0F0C0;
+  color: #2c3e50;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.planner-form select:focus,
+.planner-form input[type="text"]:focus {
+  outline: none;
+  border-color: #b8e6a1;
+  box-shadow: 0 0 0 3px rgba(184, 230, 161, 0.4);
+}
+
+.planner-form button {
+  border: none;
+  cursor: pointer;
+}
+
+.planner-form button:hover {
+  background-color: #b8e6a1;
+}
+
+/* Optional Label Styling */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #2c3e50;
+}

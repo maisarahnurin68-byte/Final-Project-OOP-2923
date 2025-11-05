@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weekly Meal Planner</title>
+  <link rel="stylesheet" href="planner.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Weekly Meal Planner</h1>
+    <nav>
+      <input type="text" id="searchInput" placeholder="Search by ingredient..." />
+      <button class="search-btn" onclick="searchRecipes()">🔍 Search</button>
+      <button onclick="goTo('homepage.html')">🏠 Home</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Weekly Planner Table -->
+    <section>
+      <h2>Weekly Plan</h2>
+      <table id="plannerTable">
+        <thead>
+          <tr>
+            <th>Meal</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+            <th>Sunday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Breakfast</td></tr>
+          <tr><td>Lunch</td></tr>
+          <tr><td>Dinner</td></tr>
+        </tbody>
+      </table>
+      <div class="planner-buttons">
+        <button onclick="savePlan()">Save Plan</button>
+        <button onclick="resetPlanner()">Reset Planner</button>
+        <button onclick="exportMealPlanAsJSON()">Download JSON</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="planner.js"></script>
+</body>
+</html>

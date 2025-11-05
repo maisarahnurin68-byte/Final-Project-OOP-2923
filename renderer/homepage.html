@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Halal Meal Planner</title>
+  <link rel="stylesheet" href="homepage.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Halal Meal Planner</h1>
+    <nav>
+      <input type="text" id="searchInput" placeholder="Search by ingredient..." />
+      <button class="search-btn" onclick="searchRecipes()">🔍 Search</button>
+      <button onclick="goTo('planner.html')">📅 Planner</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sunnah Ingredients -->
+    <section>
+      <h2>Sunnah Ingredients</h2>
+      <div id="sunnahIngredientsCards" class="card-grid"></div>
+    </section>
+
+    <!-- Meals from Sunnah Ingredients -->
+    <section>
+      <h2>Meals from Sunnah Ingredients</h2>
+      <div id="sunnahMealsCards" class="card-grid">
+        <p>Unable to load Sunnah meals.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="homepage.js"></script>
+</body>
+</html>
